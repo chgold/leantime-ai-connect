@@ -1,0 +1,13 @@
+{
+  "name": "leantime-ai-connect",
+  "version": "1.0.0",
+  "description": "Leantime AI Connect — project management tools: projects, tickets (tasks/todos) CRUD, users, milestones, clients, timesheets, comments. Servio Protocol sidecar over the Leantime JSON-RPC API.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["leantime", "project-management", "tasks", "todos", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/leantime-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
